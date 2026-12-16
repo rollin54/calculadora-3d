@@ -1,0 +1,11 @@
+# Compilado
+dist/
+*.exe
+*.pdb
+
+# Configuracion personal que genera la app
+Calculadora3D.config.txt
+
+# Varios
+Thumbs.db
+.vs/
